@@ -1,0 +1,9 @@
+Danh sach sinh vien:
+SV01 | Nguyen An | Diem TB: 7.75 | Xep loai: Kha
+SV02 | Tran Binh | Diem TB: 6.75 | Xep loai: Kha
+SV03 | Le Chi | Diem TB: 9.25 | Xep loai: Gioi
+SV04 | Pham Dung | Diem TB: 5.5 | Xep loai: Trung binh
+SV05 | Hoang Giang | Diem TB: 4.5 | Xep loai: Yeu
+
+Sinh vien co diem trung bình cao nhat:
+SV03 | Le Chi | Diem TB: 9.25 | Xep loai: Gioi
